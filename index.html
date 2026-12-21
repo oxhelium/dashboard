@@ -454,7 +454,10 @@ servers.forEach((server, index) => {
     }, index * 30000);
 
 });
-
+// পুরো Dashboard প্রতি ২ মিনিটে Auto Reload
+setInterval(() => {
+    window.location.reload();
+}, 120000);
 </script>
 
 </body>
