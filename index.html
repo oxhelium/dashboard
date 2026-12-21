@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jojo The Grate Signal For DeepxFi</title>
 
+<link rel="icon" type="image/png" href="./1777494463091.png">
+<link rel="apple-touch-icon" href="./1777494463091.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jojo The Grate Signal For DeepxFi">
+<meta property="og:description" content="DeepX Dashboard">
+<meta property="og:image" content="https://oxhelium.github.io/-/1777494463091.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jojo The Grate Signal For DeepxFi">
+<meta name="twitter:image" content="https://oxhelium.github.io/-/1777494463091.png">
+
 <style>
 * {
     box-sizing: border-box;
@@ -98,6 +110,41 @@ h2 {
     box-shadow: 0 0 8px #ff354d;
 }
 
+/* Wallet Address Marquee */
+.wallet-marquee {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    color: #d6e7ff;
+    font-family: monospace;
+    font-size: 10px;
+    line-height: 1.4;
+    opacity: .95;
+}
+
+.wallet-marquee span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: wallet-left-to-right 16s linear infinite;
+}
+
+.wallet-marquee.reverse span {
+    padding-left: 0;
+    padding-right: 100%;
+    animation-name: wallet-right-to-left;
+}
+
+@keyframes wallet-left-to-right {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(100%); }
+}
+
+@keyframes wallet-right-to-left {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
 /* Real-time clock */
 .clock {
     color: #5ee7a0;
@@ -183,6 +230,9 @@ footer {
             <div class="header-left">
                 <div class="lamp" id="lamp1"></div>
                 <div class="clock" id="clock1">00:00:00</div>
+                <div class="wallet-marquee">
+                    <span>0xabc3ac241043a1c7b0ad383d1c47dab9c11fb2c6</span>
+                </div>
             </div>
             <button class="refresh-btn" id="btn1"
                 onclick="manualRefresh(0)">↻ Refresh</button>
@@ -197,6 +247,9 @@ footer {
             <div class="header-left">
                 <div class="lamp" id="lamp2"></div>
                 <div class="clock" id="clock2">00:00:00</div>
+                <div class="wallet-marquee reverse">
+                    <span>0xe39dcdefb61c6b884c42d1919af9222d083f0cdc</span>
+                </div>
             </div>
             <button class="refresh-btn" id="btn2"
                 onclick="manualRefresh(1)">↻ Refresh</button>
@@ -211,6 +264,9 @@ footer {
             <div class="header-left">
                 <div class="lamp" id="lamp3"></div>
                 <div class="clock" id="clock3">00:00:00</div>
+                <div class="wallet-marquee">
+                    <span>0x2ea09893db881af321e1e26a7c58decd3a15ac53</span>
+                </div>
             </div>
             <button class="refresh-btn" id="btn3"
                 onclick="manualRefresh(2)">↻ Refresh</button>
@@ -225,6 +281,9 @@ footer {
             <div class="header-left">
                 <div class="lamp" id="lamp4"></div>
                 <div class="clock" id="clock4">00:00:00</div>
+                <div class="wallet-marquee reverse">
+                    <span>0xac2ca9ee29c04bc050fb0c126a345b78a4b84b01</span>
+                </div>
             </div>
             <button class="refresh-btn" id="btn4"
                 onclick="manualRefresh(3)">↻ Refresh</button>
